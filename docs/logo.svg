@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="96" height="96" role="img" aria-label="JustOnce">
+  <rect width="40" height="40" rx="12" fill="#4f46cf"/>
+  <rect x="9" y="9" width="17" height="23" rx="3" fill="#bebcff" transform="rotate(-14 17 21)"/>
+  <path d="M15 7h10l6 6v16q0 3-3 3H15q-3 0-3-3V10q0-3 3-3" fill="white"/>
+  <path d="M25 7v6h6" fill="#bebcff"/>
+  <path d="M17 21l3 3 7-8" stroke="#4f46cf" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
