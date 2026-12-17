@@ -1,0 +1,7 @@
+JustOnce browser edition
+Pyodide 0.27.7 (MPL-2.0) https://github.com/pyodide/pyodide/tree/0.27.7
+Python 3.12 (PSF) https://docs.python.org/3.12/license.html
+lxml 5.2.1 licenses are in the wheel. Office libraries include licenses in office.zip.
+PDF.js 4.10.38, pdf-lib 1.17.1, Tesseract.js 5.1.1, Tesseract.js-core 5.1.1
+Chinese recognition data from @tesseract.js-data/chi_sim 1.0.0 (Apache-2.0).
+Source and license for the application are in the JustOnce repository.

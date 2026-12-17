@@ -1,6 +1,37 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一遍就好 · JustOnce</title>
-<style>body{background:#f5f6fe;color:#1c2150;font:17px/1.7 system-ui;margin:0}main{max-width:960px;padding:5vw;margin:auto}header{display:flex;align-items:center;gap:16px;font-weight:bold;color:#5145cb}h1{font-size:clamp(32px,5vw,60px);letter-spacing:-.04em;margin:.65em 0 .2em}figure{margin:32px 0}figure img{border-radius:16px;width:100%;box-shadow:0 12px 48px #2b236222}p{max-width:44em}strong{color:#5145cb}</style>
-<main><header><img width="48" src="logo.svg" alt="">JustOnce　/　一遍就好　v1.0.0</header>
-<h1>重复的事情，做一遍就好。</h1><p>放入 Word 或 Excel 空表和相关资料，核对自动匹配的内容，下载副本。报名、文书和综测证明都能在电脑上处理。</p>
-<strong>Windows 本地运行 · 以下为操作演示</strong><figure><img src="demo.gif" alt="会议通知回填、领用清单和文书预览"></figure>
-<h2>从一份会议通知开始</h2><p>在项目仓库下载并解压源码，安装 Python 3.11 或以上版本，双击“启动.bat”。打开“通用填表”，点击“会议通知 · Word”试用虚构资料。</p></main></html>
+<!doctype html>
+<html lang="zh-CN"><head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' blob: data:; img-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'"><link rel="icon" href="logo.svg"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一遍就好 · JustOnce</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f8ff;color:#191943;font:16px/1.65 "Microsoft YaHei",sans-serif}main,nav{width:min(1080px,91%);margin:auto}nav,nav b,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}nav{padding:22px 0;border-bottom:1px solid #dde0ef}nav b{font-size:20px}a{color:#5042c5;text-decoration:none}section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:65px 0}h1{font-size:clamp(37px,4.6vw,65px);line-height:1.2;letter-spacing:-.05em;margin:15px 0 20px}strong,small{color:#5846c8}p,footer{color:#626683}button,.cta{display:inline-block;background:#5142ce;color:white;padding:12px 21px;border-radius:12px;font:inherit;border:0;cursor:pointer}.demo,article a{display:block;background:white;border:1px solid #e4e4fa;border-radius:20px;padding:22px}.demo{box-shadow:0 18px 60px #30227013}input,textarea{font:inherit;color:inherit;border:1px solid #d8d9ec;border-radius:9px;background:#fafaff;padding:6px 10px;width:100%}input{width:45%}textarea{height:95px;resize:vertical}canvas{width:100%;display:block;margin:14px 0}summary{cursor:pointer;color:#5142ce}article{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}article a:hover{border-color:#6655da;transform:translateY(-3px)}article b{font-size:19px;display:block;margin:10px 0 4px;color:#171747}article p{font-size:14px;margin:4px 0}footer{font-size:14px;padding:28px 0 55px}button:disabled{opacity:.45;cursor:default}#msg{font-size:14px} @media(max-width:760px){section{grid-template-columns:1fr;gap:20px;padding:26px 0}article{grid-template-columns:1fr 1fr}nav b{font-size:16px}.row{flex-wrap:wrap}article a{padding:14px}}
+</style></head>
+<body><nav><b><img src="logo.svg" width="40" alt="">一遍就好</b><a href="#tools">全部工具 ↘</a></nav>
+<main><section><div><small>JUSTONCE　 /　 1.2</small><h1>重复的事情，<br><strong>做一遍就好。</strong></h1>
+<p>把表格、名单和证明交给工作台。核对填好的内容和圈出的姓名，再下载副本。</p>
+<a class="cta" href="#tools">选择工具 ↓</a>
+<p id="hint">免安装 · 首次使用会加载处理组件，文件在当前浏览器中处理。</p></div>
+<div class="demo"><div class="row"><b>试试自动圈名</b><input id="who" value="示例乙" aria-label="查找姓名"></div>
+<canvas width="904" height="360" id="sheet"></canvas>
+<details><summary>换成自己的文字名单</summary><p>每人一行，姓名与编号用空格分开。只在浏览器中处理。</p><textarea id="names" aria-label="名单">示例甲 0000000001
+示例乙 0000000002
+示例丙 0000000003</textarea></details>
+<div class="row"><span id="msg" role="status"></span><button id="save">保存 PNG</button></div></div></section>
+<article id="tools"><a data-tab="start">01 ↗<b>通用填表</b><p>批量导入，核对匹配字段</p></a><a data-tab="teamView">02 ↗<b>组队报名</b><p>复用名单，选择队员</p></a><a data-tab="writer">03 ↗<b>生成文书</b><p>自动生成说明，整页预览</p></a><a data-tab="proofView">04 ↗<b>综测整理</b><p>逐页查找，放大并圈名</p></a></article>
+<footer id="guide">成员库和匹配规则保存在浏览器中，共享设备上请及时清除站点数据。网页演示生成名单摘录，不会修改证明原件。</footer></main>
+<script>
+const byId=id=>document.getElementById(id),sheet=byId('sheet'),ctx=sheet.getContext('2d');
+function render(){
+ const target=byId('who').value.trim(),rows=byId('names').value.trim().split(/\r?\n/).filter(Boolean).map(line=>line.trim().split(/[\s,，]+/));
+ const hits=rows.map((row,index)=>row.includes(target)?index:-1).filter(index=>index>=0);
+ const start=Math.max(0,Math.min((hits[0]??1)-1,rows.length-3));
+ ctx.fillStyle='#f6f7ff';ctx.fillRect(0,0,904,360);ctx.font='26px Microsoft YaHei';ctx.fillStyle='#63658a';ctx.fillText('名单摘录',36,49);ctx.fillText('姓名',228,49);ctx.fillText('编号',553,49);
+ rows.slice(start,start+3).forEach((row,index)=>{
+ const y=120+index*89,person=row.includes(target)?target:row.find(word=>!/^\d+$/.test(word))||row[0];
+ ctx.fillStyle='#fff';ctx.fillRect(16,y-46,872,80);ctx.fillStyle='#212048';ctx.font='30px Microsoft YaHei';ctx.fillText(start+index+1,45,y+6);ctx.fillText(person,228,y+6,260);ctx.fillText(row.filter(word=>word!==person).join(' '),553,y+6,310);
+ if(hits.includes(start+index)){ctx.strokeStyle='#e43646';ctx.lineWidth=4;ctx.beginPath();const width=Math.min(260,ctx.measureText(person).width);ctx.ellipse(228+width/2,y-5,width/2+21,32,-.04,0,Math.PI*2);ctx.stroke()}
+ });
+ byId('msg').textContent=hits.length===1?'已定位第 '+(hits[0]+1)+' 行':hits.length?'存在同名，请核对编号':'没有匹配，请检查姓名';
+ byId('save').disabled=hits.length!==1;
+}
+byId('who').oninput=byId('names').oninput=render;render();
+byId('save').onclick=()=>{const link=document.createElement('a');link.href=sheet.toDataURL();link.download='名单摘录.png';link.click()};
+for(const link of document.querySelectorAll('[data-tab]'))link.href='studio.html#'+link.dataset.tab;
+</script></body></html>
