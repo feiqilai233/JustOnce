@@ -237,9 +237,27 @@ def dispatch(route,payload):
   return layout
  if route=='generate':return generate_doc(payload)
  if route=='header':
-  lines=[''.join(unicodedata.normalize('NFKC',line).split()) for line in payload['lines']][:10]
-  when,message=read_date(''.join(lines))
-  return dict(date=when,title=read_title(lines),message=message,source='首页顶部')
+  lines=[''.join(unicodedata.normalize('NFKC',line).split()) for line in payload['lines'] if line.strip()]
+  lines=[re.sub(r'2[Oo〇d](?=\d{2}年)','20',line).replace('曰','日') for line in lines]
+  body=[]
+  for line in lines[:32]:
+   if re.search(r'学号.*姓名|姓名.*学号|\d{9,}',line) and body:break
+   body.append(line)
+  text=''.join(body)
+  repaired=re.sub(r'(20(\d{2})年\d{1,2}月\d{1,2}[日号](?:至|到|[-—]))2(?:[Oo〇dD])?\2年(?=\d{1,2}月)',r'\1',text)
+  when,message=read_date(repaired)
+  if repaired!=text and '-' in when:message='结束年份识别不完整，按同年推测，请核对。'
+  source='首页正文'
+  if not when and not message:
+   when,message=read_date(' '.join(lines[-6:]))
+   if when:source='页尾日期';message='可能是落款日期，请核对。'
+  title=read_title(body).replace(',', '，')
+  notification=re.search(r'关于公布(?:20\d{2}年)?(.{3,70}?)结果的通知',text)
+  if notification:title=notification[1]
+  if not title:
+   match=re.search(r'(?:参与|参加|举办|组织|开展)(?:了|的)?[“《]([^”》]{3,60})[”》]',text)
+   if match:title=match[1]
+  return dict(date=when,title=title,message=message,source=source)
  raise ValueError('无法处理该请求')
 
 def invoke(route,raw):

@@ -6,7 +6,7 @@ const asset=file=>new URL('vendor/'+file,location.href).href;
 function office(route,payload){
   if(window.parent!==window && parent.justOffice)return parent.justOffice(route,payload);
   if(!worker){
-    worker=new Worker('worker.js');
+    worker=new Worker('worker.js?v=130');
     worker.onmessage=({data})=>{
       const waiter=pending.get(data.id);
       pending.delete(data.id);
@@ -94,6 +94,7 @@ function locate(lines,query,page){
     const start=chars.map(item=>item.letter).join('').indexOf(name);
     if(start<0)continue;
     const matched=chars.slice(start,start+name.length);
+    if(matched.some((part,i)=>i&&part.x-matched[i-1].x-matched[i-1].w>part.h*1.8))continue;
     const left=Math.min(...matched.map(c=>c.x)),right=Math.max(...matched.map(c=>c.x+c.w));
     const top=Math.min(...matched.map(c=>c.y)),bottom=Math.max(...matched.map(c=>c.y+c.h));
     const pad=(bottom-top)*.28;
@@ -124,10 +125,28 @@ function clearGrid(canvas){
   ctx.putImageData(pixels,0,0);
   return canvas;
 }
+let vision,visionQueue=Promise.resolve();
+function recognizePage(canvas){
+  const task=visionQueue.then(async()=>{
+    const bitmap=await createImageBitmap(canvas);
+    vision ||= new Worker('vision.js');
+    return new Promise((resolve,reject)=>{
+      const timeout=setTimeout(()=>reject(Error('中文识别超时')),100000);
+      vision.onmessage=({data})=>{
+        clearTimeout(timeout);
+        if(data.error)reject(Error(data.error));else resolve(data.lines);
+      };
+      vision.onerror=()=>{clearTimeout(timeout);reject(Error('中文识别模块未加载'))};
+      vision.postMessage(bitmap,[bitmap]);
+    });
+  });
+  visionQueue=task.catch(()=>{vision?.terminate();vision=null});
+  return task.catch(()=>ocr(clearGrid(canvas)));
+}
 async function scan(input){
   const file=await openFile(input);
   try{
-    let box=null,number=input.page||1,header={},firstLines;
+    let box=null,number=input.page||1,header={},firstLines,firstCanvas;
     if(input.name&&!input.continuation){
       for(let n=1;n<=file.total;n++){
         const page=await file.page(n);
@@ -136,21 +155,36 @@ async function scan(input){
       }
     }
     if(input.header){
-      const first=await file.page(1);
-      firstLines=first.lines.length?first.lines:await ocr(clearGrid(await first.draw()));
-      header=await office('header',{lines:firstLines.map(l=>l.text)});
+      try{
+        const first=await file.page(1);
+        const parse=lines=>office('header',{lines:lines.map(line=>line.text)});
+        header=await parse(first.lines);
+        if(!header.date&&file.total>1&&first.lines.some(line=>line.text.includes('通知'))){
+          const next=await file.page(2);
+          const candidate=await parse(next.lines);
+          if(candidate.date)header.message='第 2 页疑似落款 '+candidate.date+'，请核对实际活动时间。';
+        }
+        if(!first.lines.length||(!box&&(!header.date||!header.title))||input.deep){
+          firstCanvas=await first.draw();
+          firstLines=await recognizePage(firstCanvas);
+          const extra=await parse(firstLines);
+          header={...extra,date:extra.date||header.date,title:extra.title||header.title};
+        }
+      }catch(error){header={message:'活动信息读取失败，姓名仍会继续查找。'}}
     }
     const page=await file.page(number);
-    let canvas;
     if(input.name&&!box){
-      if(input.deep||page.lines.length<5||input.kind!=='pdf'){
-        canvas=await page.draw();
-        box=locate(!page.lines.length&&firstLines?firstLines:await ocr(clearGrid(canvas)),input.name,page);
+      const canvas=firstCanvas||await page.draw();
+      const lines=firstLines||await recognizePage(canvas);
+      box=locate(lines,input.name,page);
+      if(!box&&(input.deep||file.total===1)){
+        const legacy=await ocr(clearGrid(canvas)).catch(()=>[]);
+        box=locate(legacy,input.name,page);
       }
       if(!box&&number<file.total)return {header,total:file.total,nextPage:number+1};
     }
     const result={page:number,total:file.total,box,header};
-    if(!input.scanOnly)result.image=(canvas||await page.draw()).toDataURL('image/jpeg',.92).split(',')[1];
+    if(!input.scanOnly)result.image=(await page.draw()).toDataURL('image/jpeg',.92).split(',')[1];
     return result;
   }finally{await file.close()}
 }
@@ -193,13 +227,14 @@ async function mark(input){
     const first=size();
     parts.push(encoder.encode(id+' '+generation+' obj\n'),serialize(page.node),encoder.encode('\nendobj\n'));
     const second=size();
-    const annotation=context.obj({Type:'Annot',Subtype:'Circle',Rect:[x-rx,y-ry,x+rx,y+ry],C:[1,0,0],F:4,BS:{W:Math.min(rx,ry)*.15,S:'S'}});
+    const annotation=context.obj({Type:'Annot',Subtype:input.shape==='rect'?'Square':'Circle',Rect:[x-rx,y-ry,x+rx,y+ry],C:[1,0,0],F:4,BS:{W:Math.min(rx,ry)*.15,S:'S'}});
     parts.push(encoder.encode(ref.objectNumber+' 0 obj\n'),serialize(annotation),encoder.encode('\nendobj\n'));
     const xref=size();
     parts.push(encoder.encode('xref\n'+id+' 1\n'+pad(first)+' '+String(generation).padStart(5,'0')+' n \n'+ref.objectNumber+' 1\n'+pad(second)+' 00000 n \ntrailer\n<< /Size '+(ref.objectNumber+1)+' /Root '+context.trailerInfo.Root+' /Prev '+previous+' >>\nstartxref\n'+xref+'\n%%EOF\n'));
     return new Uint8Array(await new Blob(parts).arrayBuffer());
   }
-  page.drawEllipse({x:crop.x+cx*crop.width,y:crop.y+cy*crop.height,xScale:rx,yScale:ry,borderWidth:Math.min(rx,ry)*.15,borderColor:rgb(1,0,0)});
+  if(input.shape==="rect")page.drawRectangle({x:crop.x+cx*crop.width-rx,y:crop.y+cy*crop.height-ry,width:2*rx,height:2*ry,borderWidth:Math.min(rx,ry)*.15,borderColor:rgb(1,0,0)});
+  else page.drawEllipse({x:crop.x+cx*crop.width,y:crop.y+cy*crop.height,xScale:rx,yScale:ry,borderWidth:Math.min(rx,ry)*.15,borderColor:rgb(1,0,0)});
   return output.save();
 }
 function preview(input){

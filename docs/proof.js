@@ -15,10 +15,10 @@
   const payload = async item => ({kind:suffix(item.file),raw:await encode(item.file)});
   const filename = () => (date.value.trim()+'+'+title.value.trim()).replace(/[\\/:*?"<>|]/g,'-')+'.pdf';
   function progress() {
-    get('progressProof').textContent = queue.length ? '共 '+queue.length+' 份 · 已圈 '+queue.filter(item=>item.box).length+' · 已下载 '+queue.filter(item=>item.saved).length+' · 待处理 '+queue.filter(item=>item.pending).length : '可多选或拖入，最多 200 份，每份 ≤ 10 MB';
+    get('progressProof').textContent = queue.length ? '共 '+queue.length+' 份 · 已标注 '+queue.filter(item=>item.box).length+' · 已下载 '+queue.filter(item=>item.saved).length+' · 待处理 '+queue.filter(item=>item.pending).length : '可多选或拖入，最多 200 份，每份 ≤ 10 MB';
     list.hidden = !queue.length;
     queue.forEach((item,index)=>{
-      const label = item.saved ? '已下载' : item.box ? '已圈 p.'+item.page : item.state;
+      const label = item.saved ? '已下载' : item.box ? '已标注 p.'+item.page : item.state;
       const option = list.options[index];
       option.textContent = label+' · '+item.file.name;
       option.title = item.file.webkitRelativePath || item.file.name;
@@ -52,7 +52,8 @@
     context.strokeStyle = '#ff0000';
     context.lineWidth = Math.min(width,height)*.073;
     context.beginPath();
-    context.ellipse(left*canvas.width+width/2,top*canvas.height+height/2,width/2,height/2,0,0,2*Math.PI);
+    if(get('shape').value==='rect') context.rect(left*canvas.width,top*canvas.height,width,height);
+    else context.ellipse(left*canvas.width+width/2,top*canvas.height+height/2,width/2,height/2,0,0,2*Math.PI);
     context.stroke();
   }
   function center() {
@@ -66,6 +67,7 @@
       viewport.scrollIntoView({block:'center'});
   }
   function details(item) {
+    get('shape').value=item.shape||'oval';
     date.value=item.date;
     title.value=item.title;
     get('headerHint').textContent=item.hint || '自动读取首页，可手动修正。';
@@ -94,7 +96,7 @@
       canvas.hidden=false;
       paint();
       if (box) center();
-      note((box ? '第 '+item.page+' 页已圈出，请核对姓名和学号。' : item.state)+(result.signed?' 有数字签名，验签请使用原件。':''));
+      note((box ? '第 '+item.page+' 页已标注，请核对姓名和学号。' : item.state)+(result.signed?' 有数字签名，验签请使用原件。':''));
     } catch(error) {
       if (stamp===displayId) note(error.message);
     } finally {if(stamp===displayId) refresh();}
@@ -112,7 +114,7 @@
           let current=1;
           while (item.version===version && item.pending) {
             item.state=query ? '搜索第 '+current+' 页…' : '读取首页…';
-            if (item===active) note(item.state);
+            if (item===active) note(item.state+' 正在本机识别，请稍候。');
             progress();
             const result=await post('proof',{...source,page:current,name:query,header:!item.header,
               scanOnly:true,continuation:current>1,deep:item.deep});
@@ -154,10 +156,12 @@
       invalidate(item);
       item.page=1;
       item.deep=deep;
+      if(deep)item.header=false;
       item.pending=true;
       item.state='排队中';
     }
     if (active && items.includes(active)) display(active);
+    else refresh(false);
     work();
   }
   function enqueue(event) {
@@ -165,11 +169,11 @@
     event.target.value='';
     const valid=files.filter(file=>['pdf','jpg','jpeg','png'].includes(suffix(file)) && file.size<=10485760);
     if (valid.length+queue.length>200) return note('超过 200 份，本批未加入。请先清空队列。');
-    const added=valid.map(file=>({file,date:'',title:'',page:1,total:1,state:'排队中'}));
+    const added=valid.map(file=>({file,shape:get('shape').value,date:'',title:'',page:1,total:1,state:'排队中'}));
     queue.push(...added);
     for (const item of added) list.add(new Option(item.file.name));
     if (!active) active=queue[0];
-    if (added.length) search(added);
+    if (added.length) {clearTimeout(debounce);search(queue.filter(item=>added.includes(item)||item.state==='等待姓名'));}
     if (files.length!==valid.length) alert('已跳过 '+(files.length-valid.length)+' 份不支持的文件或超过 10 MB 的证明。');
   }
   get('certificate').onchange=get('proofFolder').onchange=enqueue;
@@ -181,7 +185,7 @@
     queue=[];
     list.replaceChildren();
     active=picture=box=anchor=null;
-    date.value=title.value=name.value='';
+    date.value=title.value='';if(!remember.checked)name.value='';
     canvas.hidden=true;
     note('');
     get('headerHint').textContent='';
@@ -211,7 +215,20 @@
     if (active) {active[key]=field.value; active[key+'Edited']=true; active.saved=false;}
     refresh();
   };
+  const remember=get('rememberName');
+  try{
+    name.value=localStorage.getItem('justonce.proof.name')||'';
+    remember.checked=Boolean(name.value);
+  }catch{}
+  function persistName(){
+    try{
+      if(remember.checked&&name.value.trim())localStorage.setItem('justonce.proof.name',name.value.trim());
+      else localStorage.removeItem('justonce.proof.name');
+    }catch{remember.checked=false;note('浏览器未允许保存姓名。')}
+  }
+  remember.onchange=persistName;
   name.oninput=()=>{
+    persistName();
     clearTimeout(debounce);
     for (const item of queue) {invalidate(item);item.state='等待姓名';}
     ++displayId;
@@ -219,6 +236,7 @@
     paint();refresh();
     debounce=setTimeout(()=>search(queue),600);
   };
+  get('shape').onchange=()=>{if(active){active.shape=get('shape').value;active.saved=false;}paint();refresh()};
   approved.onchange=()=>refresh(false);
   function point(event) {
     const bounds = canvas.getBoundingClientRect();
@@ -226,7 +244,7 @@
       .map(value => Math.max(0,Math.min(1,value)));
   }
   canvas.onpointerdown = event => {
-    if (!active || saving) return;
+    if (!active || saving || !picture) return;
     invalidate(active);
     active.state='手动标注';
     anchor = point(event);
@@ -253,14 +271,14 @@
     const savedName = filename();
     refresh();
     try {
-      const blob = await post('mark',{...await payload(active),page:active.page,box,reviewed:true},true);
+      const blob = await post('mark',{...await payload(active),page:active.page,box,shape:get('shape').value,reviewed:true},true);
       const link = document.createElement('a');
       link.href = URL.createObjectURL(blob);
       link.download = savedName;
       link.click();
       setTimeout(()=>URL.revokeObjectURL(link.href),30000);
       active.saved=true;
-      note('已生成完整副本，红圈在第 '+active.page+' 页。');
+      note('已生成完整副本，标注在第 '+active.page+' 页。');
     } catch (error) { note(error.message); }
     finally {saving = false;refresh();}
   };

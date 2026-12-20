@@ -6,7 +6,7 @@ async function boot(){
   await py.loadPackage('lxml');
   const bundle=await fetch('office.zip');
   py.unpackArchive(await bundle.arrayBuffer(),'zip');
-  py.runPython(await (await fetch('engine.py')).text());
+  py.runPython(await (await fetch('engine.py?v=130')).text());
   return py.globals.get('invoke');
 }
 self.onmessage=async({data:{id,route,raw}})=>{

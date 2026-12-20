@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' blob: data:; img-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'"><link rel="icon" href="logo.svg">
-<script src="browser.js"></script>
+<script src="browser.js?v=130"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>一遍就好 · 通用填表</title>
@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="studio.css">
   <script defer src="studio.js"></script>
   <script defer src="tabs.js"></script>
-  <script defer src="proof.js"></script>
+  <script defer src="proof.js?v=130"></script>
 </head>
 <body>
   <header>
@@ -102,14 +102,16 @@
   <iframe hidden id="teamView" title="组队报名" data-path="workspace.html"></iframe>
   <iframe hidden id="writer" title="生成文书" data-path="writer.html"></iframe>
   <div class="frame" hidden id="proofView">
-    <div class="intro"><div><h1>综测证明整理</h1><p>查找姓名，核对红圈，再按「活动时间 + 活动名称」下载完整 PDF 副本。</p></div></div>
+    <div class="intro"><div><h1>综测证明整理</h1><p>查找姓名，核对标注，再按「活动时间 + 活动名称」下载完整 PDF 副本。</p></div></div>
     <div class="proofGrid">
       <section>
         <h2>证明与活动信息</h2>
         <label>你的姓名<input id="ownName" autocomplete="off" placeholder="输入一次，自动查找全部证明" maxlength="30"></label>
+        <label><input type="checkbox" id="rememberName">仅在这台设备记住姓名</label>
         <label>批量选择证明（PDF、JPG、PNG）<input id="certificate" multiple type="file" accept=".pdf,.png,.jpg,.jpeg"></label>
         <div class="pager"><button id="proofFolderButton" class="link">选文件夹</button><input type="file" webkitdirectory multiple hidden id="proofFolder"><button class="link" id="clearProof">清空队列</button></div>
         <small id="progressProof" role="status">可多选或拖入，最多 200 份，每份 ≤ 10 MB</small>
+        <small id="proofNote" role="status"></small>
         <select aria-label="证明队列" id="proofList" size="4" hidden></select>
         <div class="pager"><button id="findName" class="link">重新深搜本份</button><button id="nextFile" class="link">下一份 →</button></div>
         <small>自动查找并圈出首个匹配项。同名请核对学号。深搜会逐页重新识别，仍未找到可手动框选。</small>
@@ -117,20 +119,19 @@
         <label>活动时间<input id="activityDate" placeholder="导入后自动识别，或手动填写" maxlength="35"></label>
         <label>活动名称<input id="activityName" placeholder="导入后自动识别，或手动填写" maxlength="90"></label>
         <small id="saveAs"></small>
-        <label><input id="checkedProof" type="checkbox">已核对活动信息和红圈位置</label>
-        <button class="primary" disabled id="saveProof">下载红圈副本 ↓</button>
-        <p id="proofNote" role="status"></p>
+        <label><input id="checkedProof" type="checkbox">已核对活动信息和标注位置</label>
+        <button class="primary" disabled id="saveProof">下载已标注副本 ↓</button>
       </section>
       <section>
-        <div class="heading"><h2>标注预览</h2><button class="link" id="eraseBox">清除红圈</button></div>
+        <div class="heading"><h2>标注预览</h2><button class="link" id="eraseBox">清除标注</button></div>
         <div class="pager"><button id="prevProof">上一页</button><input id="pageProof" aria-label="页码" type="number" min="1" value="1"><span id="totalProof">/ 1</span><button id="nextProof">下一页</button></div>
-        <small>按住并拖动以重画红圈。每份保留一个圈，换页后需重新核对。含数字签名的文件请用原件验签，标注副本仅供核对。</small>
-        <div class="pager"><button class="link" id="focusName">定位红圈</button><button class="link" id="fitPage">查看全宽</button></div>
+        <small>按住并拖动以重画标注。每份保留一个标注，换页后需重新核对。含数字签名的文件请用原件验签，标注副本仅供核对。</small>
+        <label>标注样式 <select id="shape"><option value="oval">红圈</option><option value="rect">红框</option></select></label><div class="pager"><button class="link" id="focusName">定位标注</button><button class="link" id="fitPage">查看全宽</button></div>
         <div id="paperView"><canvas id="paper" hidden></canvas></div>
       </section>
     </div>
   </div>
-  <footer>一遍就好　·　1.2.0　 /　原件不变，审核后再导出</footer>
+  <footer>一遍就好　·　1.3.0　 /　原件不变，审核后再导出</footer>
 </body>
 </html>
 
