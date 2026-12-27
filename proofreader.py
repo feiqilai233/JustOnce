@@ -1,1 +1,350 @@
-IiIiTG9jYXRlIGFuIGV4YWN0IG5hbWUgYW5kIGFkZCBhbiBhcHByb3ZlZCB2ZWN0b3Igb3V0bGluZSB0byBhIFBERiBjb3B5LiIiIg0KaW1wb3J0IGJhc2U2NA0KZnJvbSBmdW5jdG9vbHMgaW1wb3J0IGxydV9jYWNoZQ0KZnJvbSB0aHJlYWRpbmcgaW1wb3J0IExvY2sNCmltcG9ydCByZQ0KaW1wb3J0IHN1YnByb2Nlc3MNCmltcG9ydCB0ZW1wZmlsZQ0KaW1wb3J0IHVuaWNvZGVkYXRhDQpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRlDQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgNCg0KaW1wb3J0IHB5bXVwZGYgYXMgcGRmDQoNCmZyb20gZm9ybWZpbGwgaW1wb3J0IEZvcm1FcnJvciwgZGVjb2RlX2ZpbGUNCg0KDQpEQVRFID0gcmUuY29tcGlsZShyJyg/PCFcZCkoMjBcZHsyfSnlubQoXGR7MSwyfSnmnIgoPzooXGR7MSwyfSlb5pel5Y+355uuXSk/JykNCkVORCA9IHJlLmNvbXBpbGUocicoPzroh7N85YiwfFst4oCU4oCTfu+9nl0rKSg/OigyMFxkezJ9KeW5tCk/KD86KFxkezEsMn0p5pyIKT8oXGR7MSwyfSlb5pel5Y+355uuXScpDQpTVUZGSVggPSByZS5jb21waWxlKHInKD865Y+C5Yqg5rS75YqofOa0u+WKqOWPguS4jnzlj4LliqB85Y+C5LiOfOWPguS8mnzlj4LotZt86KeC5LyXfOa0u+WKqCk/6K+B5piOKD865LmmKT8kJykNCg0KDQpkZWYgcmVhZF9kYXRlKHRleHQpOg0KICAgIHRleHQgPSByZS5zdWIocicoPzwhXGQpKDIwXGR7Mn0pWy4vLV0oXGR7MSwyfSlbLi8tXShcZHsxLDJ9KSg/IVxkKScscidcMeW5tFwy5pyIXDPml6UnLHRleHQpDQogICAgdGV4dCA9IHJlLnN1YihyJyg/PD3mnIgpKFxkezEsMn0p5LiK5pelJyxyJ1wx5pelJyx0ZXh0KQ0KICAgIGNhbmRpZGF0ZXMgPSBbXQ0KICAgIGNvbnN1bWVkID0gMA0KICAgIGZvciBtYXRjaCBpbiBEQVRFLmZpbmRpdGVyKHRleHQpOg0KICAgICAgICBpZiBtYXRjaC5zdGFydCgpIDwgY29uc3VtZWQ6DQogICAgICAgICAgICBjb250aW51ZQ0KICAgICAgICBiZWZvcmUsIGFmdGVyID0gdGV4dFttYXgoMCxtYXRjaC5zdGFydCgpLTE0KTptYXRjaC5zdGFydCgpXSwgdGV4dFttYXRjaC5lbmQoKTpdDQogICAgICAgIGlmIHJlLnNlYXJjaChyJyg/OuiQveasvnzlj5HluIPml6XmnJ985omT5Y2w5pe26Ze0fOW8gOWFt+aXpeacn3znrb7lj5F85oiq5q2ifOWFrOekuuaXpeacn3zlh7rlhbfml6XmnJ985Yi26KGo5pel5pyfKVs65Li6XT8kJywNCiAgICAgICAgICAgICAgICAgICAgIGJlZm9yZSkgb3IgYWZ0ZXIuc3RhcnRzd2l0aCgn5Lu95ZCN5Y2VJyk6DQogICAgICAgICAgICBjb250aW51ZQ0KICAgICAgICB5ZWFyLCBtb250aCwgZGF5ID0gbWF0Y2guZ3JvdXBzKCkNCiAgICAgICAgdHJ5Og0KICAgICAgICAgICAgc3RhcnQgPSBkYXRlKGludCh5ZWFyKSxpbnQobW9udGgpLGludChkYXkgb3IgMSkpDQogICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOg0KICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgdmFsdWUgPSBmJ3tzdGFydC55ZWFyfeW5tHtzdGFydC5tb250aH3mnIgnDQogICAgICAgIGlmIGRheToNCiAgICAgICAgICAgIHZhbHVlICs9IGYne3N0YXJ0LmRheX3ml6UnDQogICAgICAgIGVsaWYgYWZ0ZXJbOjFdLmlzZGlnaXQoKToNCiAgICAgICAgICAgIGNvbnRpbnVlDQogICAgICAgIHRhaWwgPSBFTkQubWF0Y2goYWZ0ZXIpIGlmIGRheSBlbHNlIE5vbmUNCiAgICAgICAgaWYgdGFpbDoNCiAgICAgICAgICAgIGNvbnN1bWVkID0gbWF0Y2guZW5kKCkgKyB0YWlsLmVuZCgpDQogICAgICAgICAgICB0cnk6DQogICAgICAgICAgICAgICAgZW5kID0gZGF0ZShpbnQodGFpbFsxXSBvciB5ZWFyKSxpbnQodGFpbFsyXSBvciBtb250aCksaW50KHRhaWxbM10pKQ0KICAgICAgICAgICAgZXhjZXB0IFZhbHVlRXJyb3I6DQogICAgICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgICAgIGlmIGVuZCA8IHN0YXJ0Og0KICAgICAgICAgICAgICAgIGNvbnRpbnVlDQogICAgICAgICAgICB2YWx1ZSArPSAnLScgKyAoZid7ZW5kLnllYXJ95bm0JyBpZiBlbmQueWVhciAhPSBzdGFydC55ZWFyIGVsc2UgJycpICsgZid7ZW5kLm1vbnRofeaciHtlbmQuZGF5feaXpScNCiAgICAgICAgc2NvcmUgPSA0IGlmIHJlLnNlYXJjaChyJyg/Oua0u+WKqHzkuL7lip585q+U6LWbfOWPgui1m3zkvJrorq4pKD865pel5pyffOaXtumXtClbOuS4ul0/JCcsYmVmb3JlKSBlbHNlIDANCiAgICAgICAgaWYgYmVmb3JlLmVuZHN3aXRoKCgn5LqOJywn5pe26Ze0OicsJ+aXpeacnzonKSkgb3IgcmUuc2VhcmNoKCfkuL7lip585Y+C5YqgfOWPguS4jnzkvZzkuLrop4LkvJd85byA5bGVJyxhZnRlcls6MTZdKToNCiAgICAgICAgICAgIHNjb3JlICs9IDINCiAgICAgICAgdW5jZXJ0YWluID0gYm9vbChkYXkgYW5kIG5vdCB0YWlsIGFuZCByZS5tYXRjaChyJ+iHs3zliLB8Wy3igJR+XXwuezEsMTN95pyIXGR7MSwyfVvml6Xlj7ddJyxhZnRlcikpDQogICAgICAgIGNhbmRpZGF0ZXMuYXBwZW5kKChzY29yZSx2YWx1ZSx1bmNlcnRhaW4pKQ0KICAgIGlmIG5vdCBjYW5kaWRhdGVzOg0KICAgICAgICByZXR1cm4gJycsICcnDQogICAgaGlnaGVzdCA9IG1heChpdGVtWzBdIGZvciBpdGVtIGluIGNhbmRpZGF0ZXMpDQogICAgYmVzdCA9IFsodmFsdWUsIHVuY2VydGFpbikgZm9yIHNjb3JlLHZhbHVlLHVuY2VydGFpbiBpbiBjYW5kaWRhdGVzIGlmIHNjb3JlID09IGhpZ2hlc3RdDQogICAgaWYgbGVuKHt2YWx1ZSBmb3IgdmFsdWUsIHVuY2VydGFpbiBpbiBiZXN0fSkgPiAxOg0KICAgICAgICByZXR1cm4gJycsICfmnInlpJrkuKrml6XmnJ/vvIzor7fnoa7orqTmtLvliqjml7bpl7TjgIInDQogICAgcmV0dXJuIGJlc3RbMF1bMF0sICfnu5PmnZ/ml6XmnJ/kuI3muIXvvIzor7fooaXlhajml7bpl7TmrrXjgIInIGlmIGJlc3RbMF1bMV0gZWxzZSAnJw0KDQoNCmRlZiByZWFkX3RpdGxlKGxpbmVzKToNCiAgICBkZWYgY2xlYW4odmFsdWUpOg0KICAgICAgICB2YWx1ZSA9IFNVRkZJWC5zdWIoJycsdmFsdWUuc3RyaXAoJyA6fF/jgIInKSkucmVwbGFjZSgn5rS75Yqo5rS75YqoJywn5rS75YqoJykNCiAgICAgICAgdmFsdWUgPSByZS5zdWIocideKD86MjApP1xkezJ9Wy3igJRdKD86MjApP1xkezJ95a2m5bm0JywnJyx2YWx1ZSkNCiAgICAgICAgdmFsdWUgPSByZS5zdWIocicoPzw9W+i1m+S8ml0p5rS75YqoJCcsICcnLCB2YWx1ZSkNCiAgICAgICAgaWYgbm90IDMgPD0gbGVuKHZhbHVlKSA8PSA3NSBvciByZS5zZWFyY2gocifnu7zlkIjmtYvor4R857u85rWL6K+B5piOfOWQjOWtpnzlrabnlJ/lkI3ljZV85omr5o+P5YWo6IO9546LfOWQjeWNleWmguS4i3zlrablj7d86Lqr5Lu96K+BfFt8XXxcZHs4fScsdmFsdWUpOg0KICAgICAgICAgICAgcmV0dXJuICcnDQogICAgICAgIHJldHVybiB2YWx1ZSBpZiByZS5zZWFyY2gocidbXHU0ZTAwLVx1OWZmZl17Mn0nLHZhbHVlKSBlbHNlICcnDQoNCiAgICBmb3IgbGluZSBpbiBsaW5lczoNCiAgICAgICAgbGFiZWwgPSByZS5tYXRjaChyJ14oPzrmtLvliqjlkI0oPzrnp7ApP3zmtLvliqjkuLvpoph85Lya6K6u5ZCN56ewfOi1m+S6i+WQjeensHzmr5TotZvlkI3np7B86aG555uu5ZCN56ewKVs677yaXSguKyknLGxpbmUpDQogICAgICAgIGlmIGxhYmVsOg0KICAgICAgICAgICAgcmV0dXJuIGNsZWFuKHJlLnNwbGl0KHInWyw7XXwoPzrmtLvliqgpPyg/OuaXpeacn3zml7bpl7R85Zyw54K5KTonLGxhYmVsWzFdKVswXSkNCiAgICB0ZXh0ID0gJycuam9pbihsaW5lcykNCiAgICBib2R5ID0gcmUuc2VhcmNoKHInKD865Li+5YqefOe7hOe7h3zlvIDlsZV85byA6K6+fOaJv+WKninnmoQoLnszLDcwfT8pKD89WyzjgII7XSg/OuWFt+S9k3znibnmraR85ZCN5Y2VfOeOsHzlhbEpfOOAgnzlhbfkvZPlkI3ljZUpJyx0ZXh0KQ0KICAgIGRldGFpbCA9IGNsZWFuKGJvZHlbMV0pIGlmIGJvZHkgZWxzZSAnJw0KICAgIGZvciBpbmRleCwgbGluZSBpbiBlbnVtZXJhdGUobGluZXNbOjRdKToNCiAgICAgICAgaWYgbm90IFNVRkZJWC5zZWFyY2gobGluZSkgb3IgbGluZS5zdGFydHN3aXRoKCgn5YW5Jywn54m55q2kJywn5pWI6K+B5piOJykpOg0KICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgaGVhZGluZyA9IGNsZWFuKGxpbmUpDQogICAgICAgIGlmIGhlYWRpbmcgYW5kIGxlbihoZWFkaW5nKSA8PSA4IGFuZCBpbmRleDoNCiAgICAgICAgICAgIHF1b3RlZCA9IHJlLnNlYXJjaChyJ+KAnChbXuKAnV0rKeKAnScsbGluZXNbaW5kZXgtMV0pDQogICAgICAgICAgICBpZiBxdW90ZWQ6DQogICAgICAgICAgICAgICAgcmV0dXJuICfigJwnK3F1b3RlZFsxXSsn4oCdJytyZS5zdWIocideW0EtWmEtel0rJywnJyxoZWFkaW5nKQ0KICAgICAgICBpZiBkZXRhaWwgYW5kIChub3QgaGVhZGluZyBvciBoZWFkaW5nIGluIGRldGFpbCk6DQogICAgICAgICAgICByZXR1cm4gZGV0YWlsDQogICAgICAgIGlmIGhlYWRpbmc6DQogICAgICAgICAgICByZXR1cm4gaGVhZGluZw0KICAgIGlmIGRldGFpbDoNCiAgICAgICAgcmV0dXJuIGRldGFpbA0KICAgIGZvciBsaW5lIGluIGxpbmVzWzozXToNCiAgICAgICAgaWYgcmUuc2VhcmNoKHInKD866LWbfOiusuW6p3zorrLlnZt86K665Z2bfOa0u+WKqHzlrqPorrLkvJp8562U6L6p5LyafOWfueiurXzlv5fmhL/mnI3liqF85Lya6K6uKSQnLGxpbmUpOg0KICAgICAgICAgICAgcmV0dXJuIGNsZWFuKGxpbmUpDQogICAgcmV0dXJuICcnDQoNCg0KZGVmIGhlYWRlcl9pbmZvKHBhZ2UsIGVuZ2luZSwgcmVwZWF0PUZhbHNlKToNCiAgICBjbGlwID0gcGFnZS5yZWN0ICogcGFnZS5kZXJvdGF0aW9uX21hdHJpeA0KICAgIGNsaXAueTEgPSBjbGlwLnkwICsgY2xpcC5oZWlnaHQgKiAoLjE1NSBpZiByZXBlYXQgZWxzZSAuMjQ1KQ0KICAgIHRleHQgPSBwYWdlLmdldF90ZXh0KGNsaXA9Y2xpcCxzb3J0PVRydWUpDQogICAgc2Nhbm5lZCA9IG5vdCByZS5zZWFyY2gocidbXHU0ZTAwLVx1OWZmZl17NH0nLHRleHQpDQogICAgaWYgc2Nhbm5lZDoNCiAgICAgICAgaWYgbm90IFBhdGgoZW5naW5lKS5pc19maWxlKCk6DQogICAgICAgICAgICByZXR1cm4gZGljdChtZXNzYWdlPSfmnKzmnLrmnKrmo4DmtYvliLDkuK3mlocgT0NS77yM6K+35omL5aGr44CCJykNCiAgICAgICAgc2NhbGUgPSBtaW4oMTUwMC9jbGlwLndpZHRoLDExMDAvY2xpcC5oZWlnaHQpDQogICAgICAgIGltYWdlID0gcGFnZS5nZXRfcGl4bWFwKG1hdHJpeD1wZGYuTWF0cml4KHNjYWxlLHNjYWxlKSxjbGlwPWNsaXAsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yc3BhY2U9cGRmLmNzR1JBWSBpZiByZXBlYXQgZWxzZSBwZGYuY3NSR0IpDQogICAgICAgIGdyYXkgPSBpbWFnZSBpZiByZXBlYXQgZWxzZSBwZGYuUGl4bWFwKHBkZi5jc0dSQVksaW1hZ2Uud2lkdGgsaW1hZ2UuaGVpZ2h0LGltYWdlLnNhbXBsZXNbOjozXSxGYWxzZSkNCiAgICAgICAgdHJ5Og0KICAgICAgICAgICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW2VuZ2luZSwnc3RkaW4nLCdzdGRvdXQnLCctbCcsJ2NoaV9zaW0nLCctLXBzbScsJzYnXSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlucHV0PWdyYXkudG9ieXRlcygncG5nJyksY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0aW1lb3V0PTEyKQ0KICAgICAgICBleGNlcHQgKE9TRXJyb3Isc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZCk6DQogICAgICAgICAgICByZXR1cm4gZGljdChtZXNzYWdlPSfpobbpg6jor4bliKvotoXml7bmiJbkuI3lj6/nlKjvvIzor7fmiYvloavjgIInKQ0KICAgICAgICB0ZXh0ID0gcmVzdWx0LnN0ZG91dC5kZWNvZGUoJ3V0ZjgnLCdyZXBsYWNlJykNCiAgICBsaW5lcyA9IFtdDQogICAgZm9yIHJhdyBpbiB1bmljb2RlZGF0YS5ub3JtYWxpemUoJ05GS0MnLHRleHQpLnNwbGl0bGluZXMoKToNCiAgICAgICAgbGluZSA9IHJlLnN1YihyJ1xzJywnJyxyYXcpLnJlcGxhY2UoJ0Fs5qCh5ZutJywnQUnmoKHlm60nKS5yZXBsYWNlKCdBbOaZuicsJ0FJ5pm6JykNCiAgICAgICAgbGluZSA9IHJlLnN1YihyJ+KAnChbXuKAnSJdKykiJyxyJ+KAnFwx4oCdJyxsaW5lKQ0KICAgICAgICBpZiByZS5zZWFyY2gociflrablj7cuKuWnk+WQjXzlp5PlkI0uKuWtpuWPt3xcZHs5LH0nLGxpbmUpOg0KICAgICAgICAgICAgYnJlYWsNCiAgICAgICAgaWYgbGluZSBhbmQgJ+aJq+aPj+WFqOiDveeOiycgbm90IGluIGxpbmU6DQogICAgICAgICAgICBsaW5lcy5hcHBlbmQobGluZSkNCiAgICBpZiBzY2FubmVkIGFuZCBub3QgcmVwZWF0Og0KICAgICAgICB0cnk6DQogICAgICAgICAgICB3aXRoIG9jcl9sb2NrOg0KICAgICAgICAgICAgICAgIHJlYWRlcj1sb2NhbF9yZWFkZXIoKQ0KICAgICAgICAgICAgICAgIGlmIHJlYWRlcjoNCiAgICAgICAgICAgICAgICAgICAgcm93cyxfPXJlYWRlcihpbWFnZS50b2J5dGVzKCdwbmcnKSkNCiAgICAgICAgICAgICAgICAgICAgZXh0cmE9WycnLmpvaW4odW5pY29kZWRhdGEubm9ybWFsaXplKCdORktDJyx3b3JkKS5zcGxpdCgpKSBmb3IgXyx3b3JkLHNjb3JlIGluIHJvd3Mgb3IgW10gaWYgZmxvYXQoc2NvcmUpPi41XQ0KICAgICAgICAgICAgICAgICAgICBpZiBleHRyYSBhbmQgKHJlYWRfZGF0ZSgnJy5qb2luKGV4dHJhKSlbMF0gb3Igbm90IGxpbmVzKToNCiAgICAgICAgICAgICAgICAgICAgICAgIGxpbmVzPWV4dHJhDQogICAgICAgIGV4Y2VwdCAoUnVudGltZUVycm9yLCBWYWx1ZUVycm9yLCBPU0Vycm9yLCBJbXBvcnRFcnJvcik6DQogICAgICAgICAgICBwYXNzDQogICAgd2hlbiwgbWVzc2FnZSA9IHJlYWRfZGF0ZSgnJy5qb2luKGxpbmVzWzoyMF0pKQ0KICAgIHRpdGxlID0gcmVhZF90aXRsZShsaW5lc1s6OV0pLnJlcGxhY2UoJ+eslOm7kScsJ+eslOWiqCcpLnJlcGxhY2UoJywnLCfvvIwnKQ0KICAgIG5vdGljZT1yZS5zZWFyY2gociflhbPkuo7lhazluIMoPzoyMFxkezJ95bm0KT8oLnszLDcwfT8p57uT5p6c55qE6YCa55+lJywnJy5qb2luKGxpbmVzKSkNCiAgICBpZiBub3RpY2U6dGl0bGU9bm90aWNlWzFdDQogICAgaWYgbm90IHJlcGVhdCBhbmQgd2hlbiBhbmQgbWVzc2FnZSBhbmQgcGFnZS5wYXJlbnQucGFnZV9jb3VudCA+IDE6DQogICAgICAgIGRvYyA9IHBhZ2UucGFyZW50DQogICAgICAgIGZvciBpbmRleCBpbiByYW5nZShsZW4oZG9jKS0xLG1heCgwLGxlbihkb2MpLTMpLC0xKToNCiAgICAgICAgICAgIG90aGVyID0gaGVhZGVyX2luZm8oZG9jW2luZGV4XSxlbmdpbmUsVHJ1ZSkNCiAgICAgICAgICAgIGlmICh0aXRsZSBhbmQgb3RoZXIuZ2V0KCd0aXRsZScpID09IHRpdGxlIGFuZCBvdGhlci5nZXQoJ2RhdGUnLCcnKS5zdGFydHN3aXRoKHdoZW4rJy0nKQ0KICAgICAgICAgICAgICAgICAgICBhbmQgbm90IG90aGVyWydtZXNzYWdlJ10pOg0KICAgICAgICAgICAgICAgIHJldHVybiBkaWN0KGRhdGU9b3RoZXJbJ2RhdGUnXSx0aXRsZT10aXRsZSxtZXNzYWdlPSfor7fmoLjlr7nnu5PmnZ/ml6XmnJ/jgIInLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNvdXJjZT1mJ+mmlumhteS4juesrCB7aW5kZXgrMX0g6aG16aG26YOoJykNCiAgICByZXR1cm4gZGljdChkYXRlPXdoZW4sIHRpdGxlPXRpdGxlLCBtZXNzYWdlPW1lc3NhZ2UsDQogICAgICAgICAgICAgICAgc291cmNlPSfpppbpobXpobbpg6ggT0NSJyBpZiBzY2FubmVkIGVsc2UgJ+mmlumhtemhtumDqOaWh+WtlycpDQoNCg0KZGVmIGxvY2F0ZShwYXJ0cywgbmFtZSwgYXJlYSk6DQogICAgdGV4dCwgYm94ZXMgPSAnJywgW10NCiAgICBmb3Igd29yZCwgYm94IGluIHBhcnRzOg0KICAgICAgICBjbGVhbiA9ICcnLmpvaW4odW5pY29kZWRhdGEubm9ybWFsaXplKCdORktDJywgd29yZCkuc3BsaXQoKSkNCiAgICAgICAgdGV4dCArPSBjbGVhbg0KICAgICAgICBib3hlcy5leHRlbmQoW2JveF0gKiBsZW4oY2xlYW4pKQ0KICAgIHN0YXJ0ID0gdGV4dC5maW5kKG5hbWUpDQogICAgaWYgc3RhcnQgPCAwOg0KICAgICAgICByZXR1cm4gTm9uZQ0KICAgIHJlY3QgPSBwZGYuUmVjdCgpDQogICAgZm9yIHBhcnQgaW4gYm94ZXNbc3RhcnQ6c3RhcnQgKyBsZW4obmFtZSldOg0KICAgICAgICByZWN0IHw9IHBhcnQNCiAgICBpZiByZWN0LmlzX2VtcHR5Og0KICAgICAgICByZXR1cm4gTm9uZQ0KICAgIHJlY3QgPSAocmVjdCArICgtcmVjdC53aWR0aCouMTQsIC1yZWN0LmhlaWdodCouMTgsIHJlY3Qud2lkdGgqLjE0LCByZWN0LmhlaWdodCouMTgpKSAmIGFyZWENCiAgICByZXR1cm4gW3JlY3QueDAvYXJlYS53aWR0aCwgcmVjdC55MC9hcmVhLmhlaWdodCwgcmVjdC54MS9hcmVhLndpZHRoLCByZWN0LnkxL2FyZWEuaGVpZ2h0XQ0KDQoNCmRlZiBzZWFyY2hfdGV4dChwYWdlLCBuYW1lKToNCiAgICBmb3IgYmxvY2sgaW4gcGFnZS5nZXRfdGV4dCgncmF3ZGljdCcsIGZsYWdzPTApWydibG9ja3MnXToNCiAgICAgICAgZm9yIGxpbmUgaW4gYmxvY2tbJ2xpbmVzJ106DQogICAgICAgICAgICBwYXJ0cyA9IFsoY2hhclsnYyddLCBwZGYuUmVjdChjaGFyWydiYm94J10pICogcGFnZS5yb3RhdGlvbl9tYXRyaXgpDQogICAgICAgICAgICAgICAgICAgICBmb3Igc3BhbiBpbiBsaW5lWydzcGFucyddIGZvciBjaGFyIGluIHNwYW5bJ2NoYXJzJ11dDQogICAgICAgICAgICBtYXRjaCA9IGxvY2F0ZShwYXJ0cywgbmFtZSwgcGFnZS5yZWN0KQ0KICAgICAgICAgICAgaWYgbWF0Y2g6DQogICAgICAgICAgICAgICAgcmV0dXJuIG1hdGNoDQoNCg0Kb2NyX2xvY2sgPSBMb2NrKCkNCg0KDQpAbHJ1X2NhY2hlKG1heHNpemU9MSkNCmRlZiBsb2NhbF9yZWFkZXIoKToNCiAgICB0cnk6DQogICAgICAgIGZyb20gcmFwaWRvY3Jfb25ueHJ1bnRpbWUgaW1wb3J0IFJhcGlkT0NSDQogICAgICAgIHJldHVybiBSYXBpZE9DUigpDQogICAgZXhjZXB0IChJbXBvcnRFcnJvciwgUnVudGltZUVycm9yLCBPU0Vycm9yLCBWYWx1ZUVycm9yKToNCiAgICAgICAgcmV0dXJuIE5vbmUNCg0KDQpkZWYgc2VhcmNoX25ldXJhbChwYWdlLCBuYW1lKToNCiAgICB3aXRoIG9jcl9sb2NrOg0KICAgICAgICByZWFkZXIgPSBsb2NhbF9yZWFkZXIoKQ0KICAgICAgICBpZiByZWFkZXIgaXMgTm9uZToNCiAgICAgICAgICAgIHJldHVybiBOb25lDQogICAgICAgIHNjYWxlID0gbWluKDExNTAvcGFnZS5yZWN0LndpZHRoLCAxNzAwL3BhZ2UucmVjdC5oZWlnaHQpDQogICAgICAgIGltYWdlID0gcGFnZS5nZXRfcGl4bWFwKG1hdHJpeD1wZGYuTWF0cml4KHNjYWxlLHNjYWxlKSkNCiAgICAgICAgaW1wb3J0IG51bXB5IGFzIG5wDQogICAgICAgIHJnYiA9IG5wLmZyb21idWZmZXIoaW1hZ2Uuc2FtcGxlcyxkdHlwZT1ucC51aW50OCkucmVzaGFwZShpbWFnZS5oZWlnaHQsaW1hZ2Uud2lkdGgsMykNCiAgICAgICAgcmVzdWx0cywgXyA9IHJlYWRlcihyZ2JbOiw6LDo6LTFdLmNvcHkoKSkNCiAgICBhcmVhID0gcGRmLlJlY3QoaW1hZ2UuaXJlY3QpDQogICAgcGllY2VzID0gW10NCiAgICBmb3IgY29ybmVycywgd29yZCwgY29uZmlkZW5jZSBpbiByZXN1bHRzIG9yIFtdOg0KICAgICAgICBpZiBmbG9hdChjb25maWRlbmNlKSA8IC41Og0KICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgeHMsIHlzID0gemlwKCpjb3JuZXJzKQ0KICAgICAgICBib3VuZHMgPSBwZGYuUmVjdChtaW4oeHMpLG1pbih5cyksbWF4KHhzKSxtYXgoeXMpKQ0KICAgICAgICBjbGVhbiA9ICcnLmpvaW4odW5pY29kZWRhdGEubm9ybWFsaXplKCdORktDJyx3b3JkKS5zcGxpdCgpKQ0KICAgICAgICBpZiBjbGVhbiA9PSBuYW1lOg0KICAgICAgICAgICAgcmV0dXJuIGxvY2F0ZShbKGNsZWFuLGJvdW5kcyldLCBuYW1lLCBhcmVhKQ0KICAgICAgICBpZiBuYW1lIGluIGNsZWFuOg0KICAgICAgICAgICAgd2VpZ2h0cyA9IFsxIGlmIG9yZChjaGFyKT4xMjcgZWxzZSAuNTUgZm9yIGNoYXIgaW4gY2xlYW5dDQogICAgICAgICAgICBzdGVwID0gYm91bmRzLndpZHRoL3N1bSh3ZWlnaHRzKQ0KICAgICAgICAgICAgc3RhcnQgPSBjbGVhbi5pbmRleChuYW1lKQ0KICAgICAgICAgICAgbGVmdCA9IGJvdW5kcy54MCArIHN1bSh3ZWlnaHRzWzpzdGFydF0pKnN0ZXANCiAgICAgICAgICAgIHBpZWNlcy5hcHBlbmQoKG5hbWUscGRmLlJlY3QobGVmdCxib3VuZHMueTAsbGVmdCtzdW0od2VpZ2h0c1tzdGFydDpzdGFydCtsZW4obmFtZSldKSpzdGVwLGJvdW5kcy55MSkpKQ0KICAgICAgICBlbGlmIGNsZWFuIGFuZCBjbGVhbiBpbiBuYW1lOg0KICAgICAgICAgICAgcGllY2VzLmFwcGVuZCgoY2xlYW4sYm91bmRzKSkNCiAgICBmb3IgaW5kZXgsKHdvcmQscmVjdCkgaW4gZW51bWVyYXRlKHBpZWNlcyk6DQogICAgICAgIGlmIHdvcmQgPT0gbmFtZToNCiAgICAgICAgICAgIHJldHVybiBsb2NhdGUoWyhuYW1lLHJlY3QpXSxuYW1lLGFyZWEpDQogICAgICAgIHJ1biA9IFsod29yZCxyZWN0KV0NCiAgICAgICAgZm9yIHRva2VuLG90aGVyIGluIHBpZWNlc1tpbmRleCsxOmluZGV4K2xlbihuYW1lKV06DQogICAgICAgICAgICBwcmV2aW91cyA9IHJ1blstMV1bMV0NCiAgICAgICAgICAgIGlmIGFicyhwcmV2aW91cy55MC1vdGhlci55MCkgPiBwcmV2aW91cy5oZWlnaHQqLjU1IG9yIG5vdCAtcHJldmlvdXMuaGVpZ2h0Ki4zIDw9IG90aGVyLngwLXByZXZpb3VzLngxIDw9IHByZXZpb3VzLmhlaWdodDoNCiAgICAgICAgICAgICAgICBicmVhaw0KICAgICAgICAgICAgcnVuLmFwcGVuZCgodG9rZW4sb3RoZXIpKQ0KICAgICAgICAgICAgbWF0Y2ggPSBsb2NhdGUocnVuLG5hbWUsYXJlYSkNCiAgICAgICAgICAgIGlmIG1hdGNoOg0KICAgICAgICAgICAgICAgIHJldHVybiBtYXRjaA0KDQoNCmRlZiB2aXN1YWxfc2VhcmNoKHBhZ2UsIG5hbWUsIGVuZ2luZSk6DQogICAgdHJ5Og0KICAgICAgICByZXN1bHQgPSBzZWFyY2hfbmV1cmFsKHBhZ2UsbmFtZSkNCiAgICAgICAgaWYgcmVzdWx0Og0KICAgICAgICAgICAgcmV0dXJuIHJlc3VsdCwgJ+S4reaWhyBPQ1InDQogICAgZXhjZXB0IEV4Y2VwdGlvbjoNCiAgICAgICAgcGFzcw0KICAgIHNjYWxlID0gbWluKDIwMDAvcGFnZS5yZWN0LndpZHRoLDI4MDAvcGFnZS5yZWN0LmhlaWdodCkNCiAgICBpbWFnZSA9IHBhZ2UuZ2V0X3BpeG1hcChtYXRyaXg9cGRmLk1hdHJpeChzY2FsZSxzY2FsZSkpDQogICAgcmV0dXJuIHNlYXJjaF9zY2FuKGltYWdlLG5hbWUsZW5naW5lKSwgJ1Rlc3NlcmFjdCcNCg0KDQpkZWYgc2VhcmNoX3NjYW4oaW1hZ2UsIG5hbWUsIGVuZ2luZSk6DQogICAgaWYgbm90IFBhdGgoZW5naW5lKS5leGlzdHMoKToNCiAgICAgICAgcmV0dXJuIE5vbmUNCiAgICB0cnk6DQogICAgICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKFtlbmdpbmUsJ3N0ZGluJywnc3Rkb3V0JywnLWwnLCdjaGlfc2ltK2VuZycsJy0tcHNtJywnNicsJ3RzdiddLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnB1dD1pbWFnZS50b2J5dGVzKCdwbmcnKSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGltZW91dD0zNSkNCiAgICBleGNlcHQgKE9TRXJyb3IsIHN1YnByb2Nlc3MuVGltZW91dEV4cGlyZWQpOg0KICAgICAgICByZXR1cm4gTm9uZQ0KICAgIGxpbmVzID0ge30NCiAgICBmb3IgbGluZSBpbiByZXN1bHQuc3Rkb3V0LmRlY29kZSgndXRmOCcsICdyZXBsYWNlJykuc3BsaXRsaW5lcygpOg0KICAgICAgICBmaWVsZHMgPSBsaW5lLnNwbGl0KCdcdCcpDQogICAgICAgIGlmIGxlbihmaWVsZHMpID09IDEyIGFuZCBmaWVsZHNbMF0gPT0gJzUnOg0KICAgICAgICAgICAgbGVmdCwgdG9wLCB3aWR0aCwgaGVpZ2h0ID0gbWFwKGludCxmaWVsZHNbNjoxMF0pDQogICAgICAgICAgICBsaW5lcy5zZXRkZWZhdWx0KHR1cGxlKGZpZWxkc1sxOjVdKSwgW10pLmFwcGVuZCgNCiAgICAgICAgICAgICAgICAoZmllbGRzWy0xXSxwZGYuUmVjdChsZWZ0LHRvcCxsZWZ0K3dpZHRoLHRvcCtoZWlnaHQpKSkNCiAgICBmb3IgcGFydHMgaW4gbGluZXMudmFsdWVzKCk6DQogICAgICAgIG1hdGNoID0gbG9jYXRlKHBhcnRzLCBuYW1lLCBwZGYuUmVjdChpbWFnZS5pcmVjdCkpDQogICAgICAgIGlmIG1hdGNoOg0KICAgICAgICAgICAgcmV0dXJuIG1hdGNoDQoNCg0KZGVmIHNpZ25lZF9jb3B5KHNvdXJjZSwgaW5kZXgsIGJveCwgcmVjdGFuZ2xlPUZhbHNlKToNCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIGZvbGRlcjoNCiAgICAgICAgcGF0aCA9IFBhdGgoZm9sZGVyKSAvICdjb3B5LnBkZicNCiAgICAgICAgcGF0aC53cml0ZV9ieXRlcyhzb3VyY2UpDQogICAgICAgIHdpdGggcGRmLm9wZW4ocGF0aCkgYXMgc2lnbmVkOg0KICAgICAgICAgICAgaWYgbm90IHNpZ25lZC5jYW5fc2F2ZV9pbmNyZW1lbnRhbGx5KCk6DQogICAgICAgICAgICAgICAgcmFpc2UgRm9ybUVycm9yKCfmraTmlofku7bkuI3og73ov73liqDmibnms6jvvIzor7fkv53nlZnljp/ku7bjgIInKQ0KICAgICAgICAgICAgcGFnZSA9IHNpZ25lZFtpbmRleF0NCiAgICAgICAgICAgIGNpcmNsZSA9IHBhZ2UuYWRkX3JlY3RfYW5ub3QoYm94KSBpZiByZWN0YW5nbGUgZWxzZSBwYWdlLmFkZF9jaXJjbGVfYW5ub3QoYm94KQ0KICAgICAgICAgICAgY2lyY2xlLnNldF9jb2xvcnMoc3Ryb2tlPSgxLDAsMCkpDQogICAgICAgICAgICBjaXJjbGUuc2V0X2JvcmRlcih3aWR0aD1taW4oYm94LndpZHRoLGJveC5oZWlnaHQpKi4wNykNCiAgICAgICAgICAgIGNpcmNsZS5zZXRfZmxhZ3MocGRmLlBERl9BTk5PVF9JU19QUklOVCkNCiAgICAgICAgICAgIGNpcmNsZS51cGRhdGUoKQ0KICAgICAgICAgICAgc2lnbmVkLnNhdmVJbmNyKCkNCiAgICAgICAgcmV0dXJuIHBhdGgucmVhZF9ieXRlcygpDQoNCg0KZGVmIGhhbmRsZShwYXlsb2FkLCBzYXZlLCBlbmdpbmUpOg0KICAgIHNvdXJjZSA9IGRlY29kZV9maWxlKHBheWxvYWQpDQogICAga2luZCA9IHBheWxvYWRbJ2tpbmQnXQ0KICAgIGlmIGtpbmQgbm90IGluICgncGRmJywncG5nJywnanBnJywnanBlZycpOg0KICAgICAgICByYWlzZSBGb3JtRXJyb3IoJ+ivt+mAieaLqSBQREbjgIFQTkcg5oiWIEpQR+OAgicpDQogICAgaWYga2luZCAhPSAncGRmJzoNCiAgICAgICAgZnJvbSBQSUwgaW1wb3J0IEltYWdlDQogICAgICAgIGZyb20gaW8gaW1wb3J0IEJ5dGVzSU8NCiAgICAgICAgd2l0aCBJbWFnZS5vcGVuKEJ5dGVzSU8oc291cmNlKSkgYXMgaW1hZ2U6DQogICAgICAgICAgICBpZiBpbWFnZS53aWR0aCppbWFnZS5oZWlnaHQgPiAzMjAwMDAwMCBvciBpbWFnZS5mb3JtYXQgbm90IGluICgnSlBFRycsJ1BORycpOg0KICAgICAgICAgICAgICAgIHJhaXNlIEZvcm1FcnJvcign6K+35L2/55So5LiN6LaF6L+HIDMyMDAg5LiH5YOP57Sg55qE54Wn54mH44CCJykNCiAgICAgICAgc291cmNlID0gcGRmLm9wZW4oc3RyZWFtPXNvdXJjZSxmaWxldHlwZT1raW5kKS5jb252ZXJ0X3RvX3BkZigpDQogICAgd2l0aCBwZGYub3BlbihzdHJlYW09c291cmNlLGZpbGV0eXBlPSdwZGYnKSBhcyBkb2M6DQogICAgICAgIGlmIGRvYy5uZWVkc19wYXNzOg0KICAgICAgICAgICAgcmFpc2UgRm9ybUVycm9yKCfkuI3lpITnkIbliqDlr4bnmoQgUERG44CCJykNCiAgICAgICAgc2lnbmVkID0gZG9jLmdldF9zaWdmbGFncygpID4gMA0KICAgICAgICBpZiBsZW4oZG9jKSA+IDMwMDoNCiAgICAgICAgICAgIHJhaXNlIEZvcm1FcnJvcign5pyA5aSa5pSv5oyBIDMwMCDpobXvvIzor7flhYjliIbmi4bmlofku7bjgIInKQ0KICAgICAgICBpbmRleCA9IGludChwYXlsb2FkWydwYWdlJ10pIC0gMQ0KICAgICAgICBpZiBub3QgMCA8PSBpbmRleCA8IGxlbihkb2MpOg0KICAgICAgICAgICAgcmFpc2UgRm9ybUVycm9yKCfpobXnoIHotoXlh7rojIPlm7TjgIInKQ0KICAgICAgICBwYWdlID0gZG9jW2luZGV4XQ0KICAgICAgICBpZiBzYXZlOg0KICAgICAgICAgICAgbGVmdCx0b3AscmlnaHQsYm90dG9tID0gbWFwKGZsb2F0LHBheWxvYWRbJ2JveCddKQ0KICAgICAgICAgICAgaWYgcGF5bG9hZC5nZXQoJ3Jldmlld2VkJykgaXMgbm90IFRydWUgb3Igbm90ICgwIDw9IGxlZnQgPCByaWdodCA8PSAxIGFuZCAwIDw9IHRvcCA8IGJvdHRvbSA8PSAxKToNCiAgICAgICAgICAgICAgICByYWlzZSBGb3JtRXJyb3IoJ+ivt+aguOWvueagh+azqOOAgicpDQogICAgICAgICAgICB3aWR0aCxoZWlnaHQgPSBwYWdlLnJlY3Qud2lkdGgscGFnZS5yZWN0LmhlaWdodA0KICAgICAgICAgICAgYm94ID0gcGRmLlJlY3QobGVmdCp3aWR0aCx0b3AqaGVpZ2h0LHJpZ2h0KndpZHRoLGJvdHRvbSpoZWlnaHQpICogcGFnZS5kZXJvdGF0aW9uX21hdHJpeA0KICAgICAgICAgICAgaWYgc2lnbmVkOg0KICAgICAgICAgICAgICAgIHJldHVybiBzaWduZWRfY29weShzb3VyY2UsaW5kZXgsYm94LHBheWxvYWQuZ2V0KCdzaGFwZScpPT0ncmVjdCcpDQogICAgICAgICAgICBkcmF3ID0gcGFnZS5kcmF3X3JlY3QgaWYgcGF5bG9hZC5nZXQoJ3NoYXBlJyk9PSdyZWN0JyBlbHNlIHBhZ2UuZHJhd19vdmFsDQogICAgICAgICAgICBkcmF3KGJveCwgY29sb3I9KDEsMCwwKSwgd2lkdGg9bWluKGJveC53aWR0aCxib3guaGVpZ2h0KSouMDczLCBvdmVybGF5PVRydWUpDQogICAgICAgICAgICByZXR1cm4gZG9jLnRvYnl0ZXMoZGVmbGF0ZT1UcnVlKQ0KICAgICAgICBuYW1lID0gJycuam9pbih1bmljb2RlZGF0YS5ub3JtYWxpemUoJ05GS0MnLHBheWxvYWQuZ2V0KCduYW1lJywnJykpLnNwbGl0KCkpDQogICAgICAgIGJveCA9IE5vbmUNCiAgICAgICAgbWV0aG9kID0gJycNCiAgICAgICAgaW5mbyA9IGhlYWRlcl9pbmZvKGRvY1swXSxlbmdpbmUpIGlmIHBheWxvYWQuZ2V0KCdoZWFkZXInKSBlbHNlIHt9DQogICAgICAgIGlmIG5hbWU6DQogICAgICAgICAgICBpZiBub3QgcGF5bG9hZC5nZXQoJ2NvbnRpbnVhdGlvbicpOg0KICAgICAgICAgICAgICAgIGZvciBvZmZzZXQgaW4gcmFuZ2UobGVuKGRvYykpOg0KICAgICAgICAgICAgICAgICAgICBjYW5kaWRhdGUgPSBkb2NbKGluZGV4K29mZnNldCklbGVuKGRvYyldDQogICAgICAgICAgICAgICAgICAgIGJveCA9IHNlYXJjaF90ZXh0KGNhbmRpZGF0ZSxuYW1lKQ0KICAgICAgICAgICAgICAgICAgICBpZiBib3g6DQogICAgICAgICAgICAgICAgICAgICAgICBwYWdlLG1ldGhvZCA9IGNhbmRpZGF0ZSwn5paH5a2XJw0KICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsNCiAgICAgICAgICAgIGlmIG5vdCBib3g6DQogICAgICAgICAgICAgICAgZm9yIG51bWJlciBpbiByYW5nZShpbmRleCxsZW4oZG9jKSk6DQogICAgICAgICAgICAgICAgICAgIGNhbmRpZGF0ZSA9IGRvY1tudW1iZXJdDQogICAgICAgICAgICAgICAgICAgIGlmIG5vdCBwYXlsb2FkLmdldCgnZGVlcCcpIGFuZCBjYW5kaWRhdGUuZ2V0X3RleHQoKS5zdHJpcCgpIGFuZCBub3QgY2FuZGlkYXRlLmdldF9pbWFnZXMoKToNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlDQogICAgICAgICAgICAgICAgICAgIHBhZ2UgPSBjYW5kaWRhdGUNCiAgICAgICAgICAgICAgICAgICAgYm94LG1ldGhvZCA9IHZpc3VhbF9zZWFyY2gocGFnZSxuYW1lLGVuZ2luZSkNCiAgICAgICAgICAgICAgICAgICAgaWYgbm90IGJveCBhbmQgbnVtYmVyKzEgPCBsZW4oZG9jKToNCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBkaWN0KHRvdGFsPWxlbihkb2MpLHBhZ2U9bnVtYmVyKzEsbmV4dFBhZ2U9bnVtYmVyKzIsaGVhZGVyPWluZm8pDQogICAgICAgICAgICAgICAgICAgIGJyZWFrDQogICAgICAgIHJlc3VsdCA9IGRpY3QodG90YWw9bGVuKGRvYykscGFnZT1wYWdlLm51bWJlcisxLGJveD1ib3gsc2lnbmVkPXNpZ25lZCxoZWFkZXI9aW5mbyxtZXRob2Q9bWV0aG9kKQ0KICAgICAgICBpZiBub3QgcGF5bG9hZC5nZXQoJ3NjYW5Pbmx5Jyk6DQogICAgICAgICAgICBzY2FsZSA9IG1pbigyMzAwL3BhZ2UucmVjdC53aWR0aCwyOTAwL3BhZ2UucmVjdC5oZWlnaHQpDQogICAgICAgICAgICBpbWFnZSA9IHBhZ2UuZ2V0X3BpeG1hcChtYXRyaXg9cGRmLk1hdHJpeChzY2FsZSxzY2FsZSkpDQogICAgICAgICAgICByZXN1bHRbJ2ltYWdlJ10gPSBiYXNlNjQuYjY0ZW5jb2RlKGltYWdlLnRvYnl0ZXMoJ2pwZWcnLGpwZ19xdWFsaXR5PTkxKSkuZGVjb2RlKCdhc2NpaScpDQogICAgICAgIHJldHVybiByZXN1bHQNCg0K
+"""Locate an exact name and add an approved vector outline to a PDF copy."""
+import base64
+from functools import lru_cache
+from threading import Lock
+import re
+import subprocess
+import tempfile
+import unicodedata
+from datetime import date
+from pathlib import Path
+
+import pymupdf as pdf
+
+from formfill import FormError, decode_file
+
+
+DATE = re.compile(r'(?<!\d)(20\d{2})年(\d{1,2})月(?:(\d{1,2})[日号目])?')
+END = re.compile(r'(?:至|到|[-—–~～]+)(?:(20\d{2})年)?(?:(\d{1,2})月)?(\d{1,2})[日号目]')
+SUFFIX = re.compile(r'(?:参加活动|活动参与|参加|参与|参会|参赛|观众|活动)?证明(?:书)?$')
+
+
+def read_date(text):
+    text = re.sub(r'(?<!\d)(20\d{2})[./-](\d{1,2})[./-](\d{1,2})(?!\d)',r'\1年\2月\3日',text)
+    text = re.sub(r'(?<=月)(\d{1,2})上日',r'\1日',text)
+    candidates = []
+    consumed = 0
+    for match in DATE.finditer(text):
+        if match.start() < consumed:
+            continue
+        before, after = text[max(0,match.start()-14):match.start()], text[match.end():]
+        if re.search(r'(?:落款|发布日期|打印时间|开具日期|签发|截止|公示日期|出具日期|制表日期)[:为]?$',
+                     before) or after.startswith('份名单'):
+            continue
+        year, month, day = match.groups()
+        try:
+            start = date(int(year),int(month),int(day or 1))
+        except ValueError:
+            continue
+        value = f'{start.year}年{start.month}月'
+        if day:
+            value += f'{start.day}日'
+        elif after[:1].isdigit():
+            continue
+        tail = END.match(after) if day else None
+        if tail:
+            consumed = match.end() + tail.end()
+            try:
+                end = date(int(tail[1] or year),int(tail[2] or month),int(tail[3]))
+            except ValueError:
+                continue
+            if end < start:
+                continue
+            value += '-' + (f'{end.year}年' if end.year != start.year else '') + f'{end.month}月{end.day}日'
+        score = 4 if re.search(r'(?:活动|举办|比赛|参赛|会议)(?:日期|时间)[:为]?$',before) else 0
+        if before.endswith(('于','时间:','日期:')) or re.search('举办|参加|参与|作为观众|开展',after[:16]):
+            score += 2
+        uncertain = bool(day and not tail and re.match(r'至|到|[-—~]|.{1,13}月\d{1,2}[日号]',after))
+        candidates.append((score,value,uncertain))
+    if not candidates:
+        return '', ''
+    highest = max(item[0] for item in candidates)
+    best = [(value, uncertain) for score,value,uncertain in candidates if score == highest]
+    if len({value for value, uncertain in best}) > 1:
+        return '', '有多个日期，请确认活动时间。'
+    return best[0][0], '结束日期不清，请补全时间段。' if best[0][1] else ''
+
+
+def read_title(lines):
+    def clean(value):
+        value = SUFFIX.sub('',value.strip(' :|_。')).replace('活动活动','活动')
+        value = re.sub(r'^(?:20)?\d{2}[-—](?:20)?\d{2}学年','',value)
+        value = re.sub(r'(?<=[赛会])活动$', '', value)
+        if not 3 <= len(value) <= 75 or re.search(r'综合测评|综测证明|同学|学生名单|扫描全能王|名单如下|学号|身份证|[|]|\d{8}',value):
+            return ''
+        return value if re.search(r'[\u4e00-\u9fff]{2}',value) else ''
+
+    for line in lines:
+        label = re.match(r'^(?:活动名(?:称)?|活动主题|会议名称|赛事名称|比赛名称|项目名称)[:：](.+)',line)
+        if label:
+            return clean(re.split(r'[,;]|(?:活动)?(?:日期|时间|地点):',label[1])[0])
+    text = ''.join(lines)
+    body = re.search(r'(?:举办|组织|开展|开设|承办)的(.{3,70}?)(?=[,。;](?:具体|特此|名单|现|共)|。|具体名单)',text)
+    detail = clean(body[1]) if body else ''
+    for index, line in enumerate(lines[:4]):
+        if not SUFFIX.search(line) or line.startswith(('兹','特此','效证明')):
+            continue
+        heading = clean(line)
+        if heading and len(heading) <= 8 and index:
+            quoted = re.search(r'“([^”]+)”',lines[index-1])
+            if quoted:
+                return '“'+quoted[1]+'”'+re.sub(r'^[A-Za-z]+','',heading)
+        if detail and (not heading or heading in detail):
+            return detail
+        if heading:
+            return heading
+    if detail:
+        return detail
+    for line in lines[:3]:
+        if re.search(r'(?:赛|讲座|讲坛|论坛|活动|宣讲会|答辩会|培训|志愿服务|会议)$',line):
+            return clean(line)
+    return ''
+
+
+def header_info(page, engine, repeat=False):
+    clip = page.rect * page.derotation_matrix
+    clip.y1 = clip.y0 + clip.height * (.155 if repeat else .245)
+    text = page.get_text(clip=clip,sort=True)
+    scanned = not re.search(r'[\u4e00-\u9fff]{4}',text)
+    if scanned:
+        if not Path(engine).is_file():
+            return dict(message='本机未检测到中文 OCR，请手填。')
+        scale = min(1500/clip.width,1100/clip.height)
+        image = page.get_pixmap(matrix=pdf.Matrix(scale,scale),clip=clip,
+                                colorspace=pdf.csGRAY if repeat else pdf.csRGB)
+        gray = image if repeat else pdf.Pixmap(pdf.csGRAY,image.width,image.height,image.samples[::3],False)
+        try:
+            result = subprocess.run([engine,'stdin','stdout','-l','chi_sim','--psm','6'],
+                                    input=gray.tobytes('png'),capture_output=True,timeout=12)
+        except (OSError,subprocess.TimeoutExpired):
+            return dict(message='顶部识别超时或不可用，请手填。')
+        text = result.stdout.decode('utf8','replace')
+    lines = []
+    for raw in unicodedata.normalize('NFKC',text).splitlines():
+        line = re.sub(r'\s','',raw).replace('Al校园','AI校园').replace('Al智','AI智')
+        line = re.sub(r'“([^”"]+)"',r'“\1”',line)
+        if re.search(r'学号.*姓名|姓名.*学号|\d{9,}',line):
+            break
+        if line and '扫描全能王' not in line:
+            lines.append(line)
+    if scanned and not repeat:
+        try:
+            with ocr_lock:
+                reader=local_reader()
+                if reader:
+                    rows,_=reader(image.tobytes('png'))
+                    extra=[''.join(unicodedata.normalize('NFKC',word).split()) for _,word,score in rows or [] if float(score)>.5]
+                    if extra and (read_date(''.join(extra))[0] or not lines):
+                        lines=extra
+        except (RuntimeError, ValueError, OSError, ImportError):
+            pass
+    when, message = read_date(''.join(lines[:20]))
+    title = read_title(lines[:9]).replace('笔黑','笔墨').replace(',','，')
+    notice=re.search(r'关于公布(?:20\d{2}年)?(.{3,70}?)结果的通知',''.join(lines))
+    if notice:title=notice[1]
+    if not repeat and when and message and page.parent.page_count > 1:
+        doc = page.parent
+        for index in range(len(doc)-1,max(0,len(doc)-3),-1):
+            other = header_info(doc[index],engine,True)
+            if (title and other.get('title') == title and other.get('date','').startswith(when+'-')
+                    and not other['message']):
+                return dict(date=other['date'],title=title,message='请核对结束日期。',
+                            source=f'首页与第 {index+1} 页顶部')
+    return dict(date=when, title=title, message=message,
+                source='首页顶部 OCR' if scanned else '首页顶部文字')
+
+
+def locate(parts, name, area):
+    text, boxes = '', []
+    for word, box in parts:
+        clean = ''.join(unicodedata.normalize('NFKC', word).split())
+        text += clean
+        boxes.extend([box] * len(clean))
+    start = text.find(name)
+    if start < 0:
+        return None
+    rect = pdf.Rect()
+    for part in boxes[start:start + len(name)]:
+        rect |= part
+    if rect.is_empty:
+        return None
+    rect = (rect + (-rect.width*.14, -rect.height*.18, rect.width*.14, rect.height*.18)) & area
+    return [rect.x0/area.width, rect.y0/area.height, rect.x1/area.width, rect.y1/area.height]
+
+
+def search_text(page, name):
+    for block in page.get_text('rawdict', flags=0)['blocks']:
+        for line in block['lines']:
+            parts = [(char['c'], pdf.Rect(char['bbox']) * page.rotation_matrix)
+                     for span in line['spans'] for char in span['chars']]
+            match = locate(parts, name, page.rect)
+            if match:
+                return match
+
+
+ocr_lock = Lock()
+
+
+@lru_cache(maxsize=1)
+def local_reader():
+    try:
+        from rapidocr_onnxruntime import RapidOCR
+        return RapidOCR()
+    except (ImportError, RuntimeError, OSError, ValueError):
+        return None
+
+
+def search_neural(page, name):
+    with ocr_lock:
+        reader = local_reader()
+        if reader is None:
+            return None
+        scale = min(1150/page.rect.width, 1700/page.rect.height)
+        image = page.get_pixmap(matrix=pdf.Matrix(scale,scale))
+        import numpy as np
+        rgb = np.frombuffer(image.samples,dtype=np.uint8).reshape(image.height,image.width,3)
+        results, _ = reader(rgb[:,:,::-1].copy())
+    area = pdf.Rect(image.irect)
+    pieces = []
+    for corners, word, confidence in results or []:
+        if float(confidence) < .5:
+            continue
+        xs, ys = zip(*corners)
+        bounds = pdf.Rect(min(xs),min(ys),max(xs),max(ys))
+        clean = ''.join(unicodedata.normalize('NFKC',word).split())
+        if clean == name:
+            return locate([(clean,bounds)], name, area)
+        if name in clean:
+            weights = [1 if ord(char)>127 else .55 for char in clean]
+            step = bounds.width/sum(weights)
+            start = clean.index(name)
+            left = bounds.x0 + sum(weights[:start])*step
+            pieces.append((name,pdf.Rect(left,bounds.y0,left+sum(weights[start:start+len(name)])*step,bounds.y1)))
+        elif clean and clean in name:
+            pieces.append((clean,bounds))
+    for index,(word,rect) in enumerate(pieces):
+        if word == name:
+            return locate([(name,rect)],name,area)
+        run = [(word,rect)]
+        for token,other in pieces[index+1:index+len(name)]:
+            previous = run[-1][1]
+            if abs(previous.y0-other.y0) > previous.height*.55 or not -previous.height*.3 <= other.x0-previous.x1 <= previous.height:
+                break
+            run.append((token,other))
+            match = locate(run,name,area)
+            if match:
+                return match
+
+
+def visual_search(page, name, engine):
+    try:
+        result = search_neural(page,name)
+        if result:
+            return result, '中文 OCR'
+    except Exception:
+        pass
+    scale = min(2000/page.rect.width,2800/page.rect.height)
+    image = page.get_pixmap(matrix=pdf.Matrix(scale,scale))
+    return search_scan(image,name,engine), 'Tesseract'
+
+
+def search_scan(image, name, engine):
+    if not Path(engine).exists():
+        return None
+    try:
+        result = subprocess.run([engine,'stdin','stdout','-l','chi_sim+eng','--psm','6','tsv'],
+                                input=image.tobytes('png'), capture_output=True, timeout=35)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    lines = {}
+    for line in result.stdout.decode('utf8', 'replace').splitlines():
+        fields = line.split('\t')
+        if len(fields) == 12 and fields[0] == '5':
+            left, top, width, height = map(int,fields[6:10])
+            lines.setdefault(tuple(fields[1:5]), []).append(
+                (fields[-1],pdf.Rect(left,top,left+width,top+height)))
+    for parts in lines.values():
+        match = locate(parts, name, pdf.Rect(image.irect))
+        if match:
+            return match
+
+
+def signed_copy(source, index, box, rectangle=False):
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder) / 'copy.pdf'
+        path.write_bytes(source)
+        with pdf.open(path) as signed:
+            if not signed.can_save_incrementally():
+                raise FormError('此文件不能追加批注，请保留原件。')
+            page = signed[index]
+            circle = page.add_rect_annot(box) if rectangle else page.add_circle_annot(box)
+            circle.set_colors(stroke=(1,0,0))
+            circle.set_border(width=min(box.width,box.height)*.07)
+            circle.set_flags(pdf.PDF_ANNOT_IS_PRINT)
+            circle.update()
+            signed.saveIncr()
+        return path.read_bytes()
+
+
+def handle(payload, save, engine):
+    source = decode_file(payload)
+    kind = payload['kind']
+    if kind not in ('pdf','png','jpg','jpeg'):
+        raise FormError('请选择 PDF、PNG 或 JPG。')
+    if kind != 'pdf':
+        from PIL import Image
+        from io import BytesIO
+        with Image.open(BytesIO(source)) as image:
+            if image.width*image.height > 32000000 or image.format not in ('JPEG','PNG'):
+                raise FormError('请使用不超过 3200 万像素的照片。')
+        source = pdf.open(stream=source,filetype=kind).convert_to_pdf()
+    with pdf.open(stream=source,filetype='pdf') as doc:
+        if doc.needs_pass:
+            raise FormError('不处理加密的 PDF。')
+        signed = doc.get_sigflags() > 0
+        if len(doc) > 300:
+            raise FormError('最多支持 300 页，请先分拆文件。')
+        index = int(payload['page']) - 1
+        if not 0 <= index < len(doc):
+            raise FormError('页码超出范围。')
+        page = doc[index]
+        if save:
+            left,top,right,bottom = map(float,payload['box'])
+            if payload.get('reviewed') is not True or not (0 <= left < right <= 1 and 0 <= top < bottom <= 1):
+                raise FormError('请核对标注。')
+            width,height = page.rect.width,page.rect.height
+            box = pdf.Rect(left*width,top*height,right*width,bottom*height) * page.derotation_matrix
+            if signed:
+                return signed_copy(source,index,box,payload.get('shape')=='rect')
+            draw = page.draw_rect if payload.get('shape')=='rect' else page.draw_oval
+            draw(box, color=(1,0,0), width=min(box.width,box.height)*.073, overlay=True)
+            return doc.tobytes(deflate=True)
+        name = ''.join(unicodedata.normalize('NFKC',payload.get('name','')).split())
+        box = None
+        method = ''
+        info = header_info(doc[0],engine) if payload.get('header') else {}
+        if name:
+            if not payload.get('continuation'):
+                for offset in range(len(doc)):
+                    candidate = doc[(index+offset)%len(doc)]
+                    box = search_text(candidate,name)
+                    if box:
+                        page,method = candidate,'文字'
+                        break
+            if not box:
+                for number in range(index,len(doc)):
+                    candidate = doc[number]
+                    if not payload.get('deep') and candidate.get_text().strip() and not candidate.get_images():
+                        continue
+                    page = candidate
+                    box,method = visual_search(page,name,engine)
+                    if not box and number+1 < len(doc):
+                        return dict(total=len(doc),page=number+1,nextPage=number+2,header=info)
+                    break
+        result = dict(total=len(doc),page=page.number+1,box=box,signed=signed,header=info,method=method)
+        if not payload.get('scanOnly'):
+            scale = min(2300/page.rect.width,2900/page.rect.height)
+            image = page.get_pixmap(matrix=pdf.Matrix(scale,scale))
+            result['image'] = base64.b64encode(image.tobytes('jpeg',jpg_quality=91)).decode('ascii')
+        return result
+
